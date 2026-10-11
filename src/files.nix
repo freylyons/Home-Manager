@@ -44,6 +44,7 @@
           "files_kitty.desktop"
           "media_kitty.desktop"
           "notes_kitty.desktop"
+	  "e621.desktop"
       ]
       //
       # system icons

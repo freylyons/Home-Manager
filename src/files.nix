@@ -47,6 +47,7 @@
           "e621.desktop"
           "immich.desktop"
           "fetlife.desktop"
+          "chatgpt.desktop"
       ]
       //
       # system icons
@@ -64,6 +65,7 @@
         "E621_logo.svg.webp"
         "immich.png"
         "fetlife_logo.png"
+        "chatgpt.png"
       ]
       // 
       # dolphin places
